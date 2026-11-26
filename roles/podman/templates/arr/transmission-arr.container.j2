@@ -11,7 +11,6 @@ RestartSec=5
 AutoUpdate=registry
 ContainerName=transmission-arr
 Environment=PUID={{ podman_uid }} PGID={{ podman_gid }} UMASK=002
-Environment=USER=mimir
 Environment=TZ=America/Los_Angeles
 EnvironmentFile=transmission-arr.env
 EnvironmentFile=%t/gluetun-arr-forwarded-port.env
