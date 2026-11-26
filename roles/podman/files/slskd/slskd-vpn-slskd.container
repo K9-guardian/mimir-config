@@ -20,3 +20,7 @@ Volume=/mnt/scratch/slskd:/files
 
 [Install]
 WantedBy=default.target
+
+[Service]
+Restart=on-failure
+RestartSec=5s

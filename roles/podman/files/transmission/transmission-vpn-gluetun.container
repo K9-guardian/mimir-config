@@ -11,3 +11,7 @@ Volume=./gluetun-config.toml:/gluetun/auth/config.toml:ro
 
 [Install]
 WantedBy=default.target
+
+[Service]
+Restart=on-failure
+RestartSec=5s

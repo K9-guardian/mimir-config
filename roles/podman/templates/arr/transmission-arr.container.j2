@@ -24,3 +24,7 @@ Volume=/mnt/nas/arr:/data
 
 [Install]
 WantedBy=default.target
+
+[Service]
+Restart=on-failure
+RestartSec=5s

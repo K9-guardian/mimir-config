@@ -7,3 +7,7 @@ Image=lscr.io/linuxserver/prowlarr:latest
 Pod=arr.pod
 GroupAdd=keep-groups
 Volume=prowlarr_config:/config:U,Z
+
+[Service]
+Restart=on-failure
+RestartSec=5s

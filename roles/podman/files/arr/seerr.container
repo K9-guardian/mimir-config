@@ -8,3 +8,7 @@ Volume=seerr_config:/app/config:U,Z
 
 [Install]
 WantedBy=default.target
+
+[Service]
+Restart=on-failure
+RestartSec=5s
