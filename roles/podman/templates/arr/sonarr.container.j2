@@ -1,0 +1,14 @@
+[Container]
+AutoUpdate=registry
+ContainerName=sonarr
+Environment=PUID={{ podman_uid }} PGID={{ podman_gid }} UMASK=002
+Environment=TZ=America/Los_Angeles
+Image=lscr.io/linuxserver/sonarr:latest
+Pod=arr.pod
+GroupAdd=keep-groups
+Volume=sonarr_config:/config:U,Z
+Volume=/mnt/nas/arr:/data
+
+[Service]
+Restart=on-failure
+RestartSec=5s

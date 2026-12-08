@@ -47,6 +47,7 @@
         owner: root
         group: root
         mode: '644'
+
     - name: Deploy arr files
       ansible.builtin.template:
         src: "{{ item }}.j2"
@@ -57,9 +58,11 @@
       loop:
         - "arr/prowlarr.container"
         - "arr/radarr.container"
+        - "arr/sonarr.container"
       notify:
         - Reload podman systemd
         - Restart podman arr
+
     - name: Deploy transmission-arr
       ansible.builtin.template:
         src: "{{ item }}.j2"
